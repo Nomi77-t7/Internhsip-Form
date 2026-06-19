@@ -1,0 +1,16 @@
+{
+  "name": "flycon-ai-internship-form",
+  "version": "1.0.0",
+  "description": "Flycon AI Summer Internship application form with admin dashboard and Excel export",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "multer": "^2.2.0",
+    "xlsx": "^0.18.5"
+  }
+}
